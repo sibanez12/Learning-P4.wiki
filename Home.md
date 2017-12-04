@@ -50,3 +50,12 @@ More Exercises
 --------------
 
 If you would like some more hands-on experience with P4 please see the [README](https://github.com/p4lang/tutorials/tree/master/P4D2_2017_Fall/exercises#p4-tutorial) on the github repository, which will walk you through more tutorial exercises.
+
+FAQs
+====
+
+
+Additional Resources
+====================
+
+
