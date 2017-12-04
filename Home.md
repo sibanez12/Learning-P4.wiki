@@ -1,14 +1,52 @@
-Learning P4
-===========
+Getting Started With P4
+=======================
 
-Contents
----------
+**What** is P4?
+* P4 is a programming language to describe packet processing. It is commonly used to specify how network devices, such as switches and routers, should process packets in the data plane.
 
-* Brief motivation - Why learn P4?
-* Self-Guided P4 tutorial with links to videos and github exercises
-* FAQs
-* Pointers to additional resources
-    * Talks
-    * Slides
-    * Github
+**Who** should learn P4?
+* Network device manufacturers
+* Network operators
+* Researchers interested in: new network applications, switch design, programming languages
+* Teachers / students that would like to teach / learn about the fundamentals of computer networking while obtaining hands-on experience
 
+**Why** should I learn P4?
+* P4 is becoming widely adopted as the de facto standard for describing the packet processing functionality of network devices. As its adoption continues to grow in both industry and academia, it will become more and more important to understand how to read and write P4 programs.
+
+**When** should I learn P4?
+* Now!
+
+**Where** can I learn P4?
+* The rest of this page will walk through some hands-on tutorial exercises using open source software that is free to download. Also see this page (TODO: add link to additional P4 resources page) for more P4 references.
+
+Hands-on Tutorials
+==================
+
+We've put together some introductory material to help you get started learning P4. Please visit [here](https://github.com/p4lang/tutorials/tree/master/P4D2_2017_Fall/exercises#obtaining-required-software) for instructions to set up the environment that we will use for the tutorial assignments.
+
+Introduction to P4
+------------------
+
+(TODO: add link to intro video)
+
+P4 Basics / Exercise 1 - Basic IP Routing
+-----------------------------------------
+
+**Part I**
+
+(TODO: add link to basics I video)
+
+**Part II**
+
+(TODO: add link to basics II video)
+
+Exercise 2 - Basic Tunneling
+----------------------------
+
+(TODO: add link to basic tunneling video)
+
+
+More Exercises
+--------------
+
+If you would like some more hands-on experience with P4 please see the [README](https://github.com/p4lang/tutorials/tree/master/P4D2_2017_Fall/exercises#p4-tutorial) on the github repository, which will walk you through more tutorial exercises.
