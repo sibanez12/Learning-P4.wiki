@@ -14,7 +14,7 @@ Getting Started With P4
 * P4 is becoming widely adopted as the de facto standard for describing the packet processing functionality of network devices. As its adoption continues to grow in both industry and academia, it will become more and more important to understand how to read and write P4 programs.
 
 **Where** can I learn P4?
-* The rest of this page will walk through some hands-on tutorial exercises using open source software that is free to download. Also see this page (TODO: add link to additional P4 resources page) for more P4 references.
+* The rest of this page will walk through some hands-on tutorial exercises using open source software that is free to download. Also see [here](https://github.com/sibanez12/Learning-P4/wiki#additional-resources) for more P4 references.
 
 **When** should I learn P4?
 * Now!
@@ -54,8 +54,19 @@ If you would like some more hands-on experience with P4 please see the [README](
 FAQs
 ====
 
+Q: What is the difference between P4 and Openflow? P4Runtime and Openflow?
+
+*A: Please refer to [this blog post](https://p4.org/p4/clarifying-the-differences-between-p4-and-openflow/) to learn about the differences between P4 and Openflow, and see [this blog post](https://p4.org/p4/announcing-p4runtime) to learn more about P4Runtime.*
+
+Q: What kinds of devices support running P4 programs?
+
+Q: Who will write P4 programs? Switch chip vendors? Network operators? Third parties?
+
 
 Additional Resources
 ====================
+
+P4Runtime Webinar: https://www.youtube.com/watch?v=oEV_qY4rOWg
+
 
 
