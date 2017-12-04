@@ -27,24 +27,23 @@ We've put together some introductory material to help you get started learning P
 Introduction to P4
 ------------------
 
-(TODO: add link to intro video)
+[Intro to P4 Video](https://youtu.be/4w-jEr99pBE)
 
 P4 Basics / Exercise 1 - Basic IP Routing
 -----------------------------------------
 
 **Part I**
 
-(TODO: add link to basics I video)
+[P4 Basics - Part I Video](https://youtu.be/cvDtVobw9wE)
 
 **Part II**
 
-(TODO: add link to basics II video)
+[P4 Basics - Part II Video](https://youtu.be/6LXtneLfAPI)
 
 Exercise 2 - Basic Tunneling
 ----------------------------
 
-(TODO: add link to basic tunneling video)
-
+[Basic Tunneling Application Video](https://youtu.be/KlEi87XYMBE)
 
 More Exercises
 --------------
