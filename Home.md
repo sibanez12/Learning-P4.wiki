@@ -55,7 +55,7 @@ FAQs
 
 Q: What is the difference between P4 and Openflow? P4Runtime and Openflow?
 
-*A: Please refer to [this blog post](https://p4.org/p4/clarifying-the-differences-between-p4-and-openflow/) to learn about the differences between P4 and Openflow, and see [this blog post](https://p4.org/p4/announcing-p4runtime) to learn more about P4Runtime.*
+*A: Please refer to [this blog post](http://p4.org/2016/05/18/clarifying-the-differences-between-p4-and-openflow/) to learn about the differences between P4 and Openflow, and see [this blog post](http://p4.org/2017/12/04/p4-runtime-putting-the-control-plane-in-charge-of-the-forwarding-plane/) to learn more about P4Runtime.*
 
 Q: What kinds of devices support running P4 programs?
 
