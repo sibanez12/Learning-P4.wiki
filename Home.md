@@ -27,10 +27,14 @@ We've put together some introductory material to help you get started learning P
 Introduction to P4
 ------------------
 
+The video below provides an overview of data plane programming and introduces the approach taken by the P4 programming language.
+
 [Intro to P4 Video](https://youtu.be/4w-jEr99pBE)
 
 P4 Basics / Exercise 1 - Basic IP Routing
 -----------------------------------------
+
+The following two videos provide an overview of the P4 programming language and walk through the first programming exercise: building a basic IP router. 
 
 **Part I**
 
@@ -42,6 +46,8 @@ P4 Basics / Exercise 1 - Basic IP Routing
 
 Exercise 2 - Basic Tunneling
 ----------------------------
+
+The following video will walk through the second programming exercise which builds off of the basic IP router to add support for a custom tunneling protocol.
 
 [Basic Tunneling Application Video](https://youtu.be/KlEi87XYMBE)
 
